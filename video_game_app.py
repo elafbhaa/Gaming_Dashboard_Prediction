@@ -920,7 +920,7 @@ st.markdown("""     ---
 <a href="mailto:elafbhaa0@gmail.com" style="color:#999; text-decoration:none;">Email</a> • 
 <a href="https://github.com/elafbhaa" target="_blank" style="color:#6e6e6e; text-decoration:none;">GitHub</a> • 
 <a href="https://www.linkedin.com/in/elaf-bahaa-aldein-50b7552aa/" target="_blank" style="color:#0A66C2; text-decoration:none;">LinkedIn</a> •
-<a href="https://wa.me/201557549995?text=Hi%20Elaf,%20I%20visited%20your%20Video%20Game%20Dashboard" 
+<a href="https://wa.me/201124701815?text=Hi%20Elaf,%20I%20visited%20your%20Video%20Game%20Dashboard" 
 target="_blank" style="color:#25D366; text-decoration:none;">WhatsApp
 </a>
 </div>
